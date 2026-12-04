@@ -1,0 +1,47 @@
+body { font-family: Roboto, Arial; }
+.button-viewproject {
+  background-color: rgb(58, 58, 228);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  height: 32px;
+  transition: opacity 0.15s, box-shadow 0.15s
+
+}
+
+.button-contactme {
+  background-color: white;
+  color: blue;
+  border-radius: 5px;
+  border-color: blue;
+  cursor: pointer;
+  border-style: solid;
+  border-width: 1px;
+  height: 34px;
+  transition: background-color 0.15s, color 0.15s, opacity 0.15s
+
+}
+
+.button-viewproject:hover {
+  opacity: 0.9;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.18)}
+ 
+.button-viewproject:active{
+  opacity: 0.7;
+}
+
+.button-contactme:hover {
+  background-color: blue;
+  color: white;
+}
+.button-contactme:active {
+  opacity: 0.7;
+}
+.githublink:hover {
+text-decoration: underline;
+
+}
+.githublink {
+   text-decoration: none;
+  }
